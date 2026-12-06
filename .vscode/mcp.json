@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "android-adb": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["tools/adb_mcp_server.py"]
+    }
+  }
+}
